@@ -4,8 +4,10 @@
   "description": "A simple project for learning a OAuth-based authentication flow.",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js"
+    "dev:OAuth": "nodemon OAuth.js",
+    "dev:OpenID": "nodemon OpenID.js",
+    "start:OAuth": "node OAuth.js",
+    "start:OpenID": "node OpenID.js"
   },
   "repository": {
     "type": "git",
@@ -13,17 +15,18 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/yangclima/OAuth-Based-Auth/issues"
-  },
   "homepage": "https://github.com/yangclima/OAuth-Based-Auth#readme",
   "dependencies": {
-    "axios": "^1.18.1",
-    "express": "^5.2.1"
+    "axios": "1.18.1",
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "express-session": "^1.19.0",
+    "jsonwebtoken": "^9.0.3",
+    "jwks-rsa": "^4.1.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "3.1.14"
   }
 }
